@@ -1,1 +1,1 @@
-* [Início](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
+* [SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
