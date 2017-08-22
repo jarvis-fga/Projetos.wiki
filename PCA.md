@@ -37,3 +37,6 @@ Se plotarmos os gráficos com dados aleatórios que passaram pelo processo, ter�
 ![Antes](http://sebastianraschka.com/images/blog/2014/principal_component_analysis_old/principal_component_analysis_old_14_1.png)
 
 ![Depois](http://sebastianraschka.com/images/blog/2014/principal_component_analysis_old/principal_component_analysis_old_49_0.png)
+
+
+Fonte: http://sebastianraschka.com/Articles/2014_pca_step_by_step.html
