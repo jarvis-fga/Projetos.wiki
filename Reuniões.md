@@ -1,0 +1,1 @@
+As reuniões feitas para decisões do projeto foram:
