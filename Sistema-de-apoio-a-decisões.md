@@ -1,3 +1,8 @@
+
+| Data       | Autor(es)   |Versão| Mudança realizada              |  
+|------------|---------------|------|--------------------------------|
+|**23/08/2017**| Julliana Almeida    | 1.0  | Versão inical do documento |
+
 A constante evolução da tecnologia leva as pessoas a armazenarem muitas informações. Nos anos 2000, por exemplo, usava-se computadores com capacidade de  64MB de memória, hoje em dia existem computadores com até 1TB memória de armazenamento, e a tendência é o acúmulo de informações conforme o crescimento do avanço tecnológico. Com essa evolução, as empresas começaram a explorar mais os dados que surgem online para tomar melhores decisões sobre suas atividades. Porém, algumas vezes esse processo é complicado de ser efetuado por não ter como extrair certas informações mesmo usando SQL. Para solucionar esse problema pode-se utilizar sistemas de apoio à decisão, que visam obter informações de alto nível a partir dos dados detalhados, por exemplo, quando um gerente quer saber quais produtos estocar em uma loja e quais descontos oferecer. Outro exemplo é uma concessionária perceber, analisando seu banco de dados, que a maioria dos carros esportivos pequenos são vendidos para mulheres cujas receitas anuais são acima de cinquenta mil reais. Essa informação faz com que a empresa direcione seu marketing para o público alvo e não desperdice dinheiro tentando atrair outras categorias. 
 
 ### Preparação de dados
