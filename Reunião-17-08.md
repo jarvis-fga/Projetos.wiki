@@ -1,4 +1,9 @@
 
+| Data       | Autor(es)   |Versão| Mudança realizada              |  
+|------------|---------------|------|--------------------------------|
+|**23/08/2017**| Julliana Almeida    | 1.0  | Versão inical do documento |
+
+
 ### Nessa reunião foram abordados os seguintes tópicos: 
 * Apresentação do [Problema](https://github.com/jarvis-fga/agua-oceanos/wiki/Descri%C3%A7%C3%A3o-do-Problema)
 * Discussão
