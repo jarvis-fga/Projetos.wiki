@@ -18,4 +18,4 @@
 
 6 [Implementing a Principal Component Analysis (PCA) – in Python, step by step](http://sebastianraschka.com/Articles/2014_pca_step_by_step.html)
 
-7 [PUCRIO](http://www2.dbd.puc-rio.br/pergamum/tesesabertas/0711323_09_cap_03.pdf)
+7 [PUCRIO SVM](http://www2.dbd.puc-rio.br/pergamum/tesesabertas/0711323_09_cap_03.pdf)
