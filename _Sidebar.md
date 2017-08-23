@@ -4,3 +4,4 @@
 * [Método Entropia](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
 * [Reuniões](https://github.com/jarvis-fga/agua-oceanos/wiki/Reuni%C3%B5es)
 * [Referência de pesquisa](https://github.com/jarvis-fga/agua-oceanos/wiki/Refer%C3%AAncias-de-Pesquisa)
+* [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
