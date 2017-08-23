@@ -1,3 +1,4 @@
+* [Descrição do Problema](https://github.com/jarvis-fga/agua-oceanos/wiki/Descri%C3%A7%C3%A3o-do-Problema)
 * [PCA](http://sebastianraschka.com/Articles/2014_pca_step_by_step.html)
 * [SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
 * [Método Entropia](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
