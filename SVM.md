@@ -24,7 +24,8 @@ No aprendizagem de máquina, as máquinas de vetores de suporte (SVM, do inglês
    Ao utilizar Support Vector Machine(SVM) se está buscando a maior distâncias entre os elementos estudados, por isso, também é conhecida como classificador de margem máxima, no entanto, ele trabalha apenas com valores linearmente separáveis o que o impede de ser aplicado a qualquer situação.
    Um hiperplano é considerado de margem máxima(ou de separação ótima) se separa um conjunto de distancia sem erro, e a distância entre os vetores das classes opostas mais próximas ao hiperplano é máxima.[7]
 
-[img.png](https://github.com/jarvis-fga/agua-oceanos/blob/master/Captura%20de%20tela%20de%202017-08-23%2014-58-15.png)
+[![img.png](https://github.com/jarvis-fga/agua-oceanos/blob/master/Captura%20de%20tela%20de%202017-08-23%2014-58-15.png)]
+
 ## Aplicações
 SVMs podem ser usados ​​para resolver vários problemas do mundo real:
 
