@@ -6,6 +6,7 @@
 * [Descrição do Problema](https://github.com/jarvis-fga/agua-oceanos/wiki/Descri%C3%A7%C3%A3o-do-Problema)
 
 ## Estudos
+* [Glossário](https://github.com/jarvis-fga/agua-oceanos/wiki/Gloss%C3%A1rio)
 * [PCA](https://github.com/jarvis-fga/agua-oceanos/wiki/PCA)
 * [SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
 * [Método Entropia](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
