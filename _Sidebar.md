@@ -2,6 +2,7 @@
 * [PCA](http://sebastianraschka.com/Articles/2014_pca_step_by_step.html)
 * [SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
 * [Método Entropia](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
+* [K-Nearest Neighbors](https://github.com/jarvis-fga/agua-oceanos/wiki/K-Nearest-Neighbors)
 * [Reuniões](https://github.com/jarvis-fga/agua-oceanos/wiki/Reuni%C3%B5es)
 * [Referência de pesquisa](https://github.com/jarvis-fga/agua-oceanos/wiki/Refer%C3%AAncias-de-Pesquisa)
 * [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
