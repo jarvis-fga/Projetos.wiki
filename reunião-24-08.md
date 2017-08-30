@@ -23,16 +23,18 @@ Nessa reunião foram abordados os seguintes tópicos:
 
 ### Proposta 
 
-* Foi decidido o conteúdo da apresentação e a divisão do conteúdo com os membros do grupo
+Foi decidido o conteúdo da apresentação e a divisão do conteúdo com os membros do grupo
 
-Metodologia - Julliana
-Engenharia de características, Analise problema, PCA - Anna 
-Métodos SVM quadrático, cúbico, linear, RBF (teoria) - Toyoshima
-Métodos Arvore simples e complexa, KNN (teoria) - Jefferson
-Métodos (pratica) - Daniel
-Validação escolhida (teoria) - Alexandre
-Validação escolhida (prática) - Andrade
-Análise Resultados - Hiroshi
-Possíveis melhorias - Ju
+
+
+* Metodologia - Julliana
+* Engenharia de características, Analise problema, PCA - Anna 
+* Métodos SVM quadrático, cúbico, linear, RBF (teoria) - Toyoshima
+* Métodos Arvore simples e complexa, KNN (teoria) - Jefferson
+* Métodos (pratica) - Daniel
+* Validação escolhida (teoria) - Alexandre
+* Validação escolhida (prática) - Andrade
+* Análise Resultados - Hiroshi
+* Possíveis melhorias - Ju
 
 
