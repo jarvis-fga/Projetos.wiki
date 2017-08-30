@@ -20,8 +20,15 @@ Nessa reunião foram abordados os seguintes tópicos:
 * Decisão de qual código utilizar para a apresentação
 * Retrospectiva do projeto
 
-
-
 ### Proposta 
 
-Foi decidido utilizar o estudo feito pelo membro Alexandre, onde houve um bom resultado quanto a precisão do algoritmos: **95.05%** com KNN e **91.08%** com SVM 
+* Foi decidido utilizar o estudo feito pelo membro Alexandre, onde houve um bom resultado quanto a precisão do algoritmos: **95.05%** com KNN e **91.08%** com SVM 
+
+Na retrospectiva, consideramos:
+Pontos positivos:
+* Interesse da equipe em aprender
+* Pró atividade da equipe
+Pontos negativos:
+* Não utilização de uma metodologia de processo para guiar as decisões
+Pontos a melhorar:
+* Criar um processo para execução de projetos para guiar os próximos problemas
