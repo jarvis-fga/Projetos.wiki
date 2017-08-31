@@ -14,15 +14,18 @@ Alguns métodos utilizados para Cross-Validation são:
 
 ### 1) Train-Test-Split cross validation  /  cross validation
 
+
+Cross validation é uma técnica que consiste em:
+
+1) Dividir dados randomicamente em 2 grupos (treino e teste)
+
+2) Utilizar os dados de treino para obter um classificador (um modelo).
+
+3) Computar o resíduo da "classificação" utilizando os dados de teste. Dessa forma, é possível avaliar o modelo utilizado de forma mais precisa.
+
+Esses passos podem ser resumidos pela figura abaixo:
+
 ![img.png](cross-val.png)
-
-Conforme pode ser visto pela imagem, Cross validation é utilizado da seguinte forma:
-
-1) Divide-se os dados randomicamente em 2 grupos (treino e teste)
-
-2) Utiliza os dados de treino para obter um classificador.
-
-3) Computa-se o resíduo da "classificação" utilizando os dados de teste. Dessa forma, é possível avaliar o modelo utilizado de forma mais precisa.
 
 ### 2) K-Fold cross validation
 
