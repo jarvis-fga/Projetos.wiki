@@ -9,7 +9,7 @@
 * [Glossário](https://github.com/jarvis-fga/agua-oceanos/wiki/Gloss%C3%A1rio)
 * [PCA](https://github.com/jarvis-fga/agua-oceanos/wiki/PCA)
 * [SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
-* [Método Entropia](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
+* [Árvore de Decisão](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
 * [K-Nearest Neighbors](https://github.com/jarvis-fga/agua-oceanos/wiki/K-Nearest-Neighbors)
 
 ## Decisões
