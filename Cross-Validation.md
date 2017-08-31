@@ -1,12 +1,12 @@
-De uma forma geral, em Machine Learning, são utilizados dados e alguma técnica a fim de gerar um modelo que pode ser utilizado para prever novos dados, como é demonstrado na figura abaixo.
+Em Machine Learning é muito comum aplicar alguma técnica a um conjunto dados a fim de gerar um modelo que pode ser utilizado para realizar predições de futuros dados de entrada, como é demonstrado na figura abaixo.
 
-![img.png](url)
+![img.png](predict.png)
 
-O objetivo é obter um modelo que seja bom para classificar dados diferentes dos utilizados para treina-lo. É simples obter um classificados que funciona bem para os dados de treino, mas não é útil. Deseja-se que o modelo generalize bem para novos conjuntos de dados, ou seja, o ideal é que não haja "overfitting". O ideal é um modelo simples que funcione bem para dados não conhecidos.
+Em geral é simples obter um classificados que funciona bem para os dados de treino, mas não é útil. Deseja-se que o modelo generalize bem para novos conjuntos de dados, ou seja, o ideal é que não haja "overfitting". O ideal é um modelo simples que funcione bem para dados não conhecidos.
 
 Na foto abaixo, percebe-se que existe um modelo que tem 100% de precisão para os dados de treino (linha vermelha). Porém, ele classificaria muito mal novos dados. Já o modelo mais simples (verde), tem uma precisão menor para os dados de treino, porém funcionaria muito melhor para realizar predições sobre novos dados.
 
-![img.png](url)
+![img.png](overffiting.png)
 
 A fim de avaliarmos o quão bem os modelos utilizados generalizam para novos dados, será utilizado Cross-Validation.
 
@@ -14,7 +14,7 @@ Alguns métodos utilizados para Cross-Validation são:
 
 ### 1) Train-Test-Split cross validation  /  cross validation
 
-![img.png](url)
+![img.png](cross-val.png)
 
 Conforme pode ser visto pela imagem, Cross validation é utilizado da seguinte forma:
 
