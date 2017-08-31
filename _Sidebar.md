@@ -11,6 +11,7 @@
 * [SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)
 * [Árvore de Decisão](https://github.com/jarvis-fga/agua-oceanos/wiki/Entropia)
 * [K-Nearest Neighbors](https://github.com/jarvis-fga/agua-oceanos/wiki/K-Nearest-Neighbors)
+* [Cross-Validation](https://github.com/jarvis-fga/agua-oceanos/wiki/Cross-Validation)
 
 ## Decisões
 * [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
