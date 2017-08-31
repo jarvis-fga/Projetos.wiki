@@ -1,0 +1,1 @@
+Descrever o que é um método Ensemble e como funciona Boosting.
