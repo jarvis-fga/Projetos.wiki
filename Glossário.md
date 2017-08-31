@@ -8,4 +8,8 @@
 
 **[SVM](https://github.com/jarvis-fga/agua-oceanos/wiki/SVM)** - Support Vector Machine, método para classificação que separa os pontos recebidos como amostra em áreas e supõe que novos pontos que estão na área de determinada classificação também seria dessa classe.
 
-**Overfitting** - Acontece quando um algorítmo gera um modelo muito específico a determinada amostra de dados, fazendo com que o modelo muito provavelmente erre casos mais generalizados.
+**Overfitting** - Refere-se a um algorítmo que gera um modelo muito específico a determinada amostra de dados, fazendo com que o modelo muito provavelmente erre casos mais generalizados.
+![Exemplo de Overfitting](https://image.ibb.co/e0mtu5/overfitting.png)
+
+**Underfitting** - Refere-se a um algorítimo que gera um modelo pouco específico a determinada amostra de dados.
+![Exemplo de Underfitting](https://image.ibb.co/gwHcMk/underfitting.png)
