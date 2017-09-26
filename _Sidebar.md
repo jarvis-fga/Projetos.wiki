@@ -27,5 +27,7 @@
    * [Reunião 05/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-05-09)
    * [Reunião 26/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-26-09)
 
+## Recomendações
+* [Recomendações Apresentação 2](https://github.com/jarvis-fga/Projetos/wiki/Recomendações---Apresentação-2)
 # Referências
 * [Referência de pesquisa](https://github.com/jarvis-fga/agua-oceanos/wiki/Refer%C3%AAncias-de-Pesquisa)
