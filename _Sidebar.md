@@ -4,6 +4,8 @@
 
 ## Contexto
 * [Descrição do Problema 1](https://github.com/jarvis-fga/agua-oceanos/wiki/Descri%C3%A7%C3%A3o-do-Problema-1)
+* [Descrição do Problema 2](https://github.com/jarvis-fga/Projetos/wiki/Descri%C3%A7%C3%A3o-do-Problema-2)
+* [Descrição do Problema 3](https://github.com/jarvis-fga/Projetos/wiki/Descri%C3%A7%C3%A3o-do-Problema-3)
 
 ## Estudos
 * [Glossário](https://github.com/jarvis-fga/agua-oceanos/wiki/Gloss%C3%A1rio)
@@ -13,6 +15,7 @@
 * [K-Nearest Neighbors](https://github.com/jarvis-fga/agua-oceanos/wiki/K-Nearest-Neighbors)
 * [Cross-Validation](https://github.com/jarvis-fga/agua-oceanos/wiki/Cross-Validation)
 * [Classificando Textos](https://github.com/jarvis-fga/agua-oceanos/wiki/Classificando-Textos)
+
 ## Decisões
 * [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
 
@@ -28,5 +31,8 @@
    * [Reunião 26/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-26-09)
    * [Checkpoint 28/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-28-09)
 
-# Referências
+## Recomendações
+* [Recomendações Apresentação 2](https://github.com/jarvis-fga/Projetos/wiki/Recomendações---Apresentação-2)
+
+## Referências
 * [Referência de pesquisa](https://github.com/jarvis-fga/agua-oceanos/wiki/Refer%C3%AAncias-de-Pesquisa)
