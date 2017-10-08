@@ -15,6 +15,7 @@
 * [K-Nearest Neighbors](https://github.com/jarvis-fga/agua-oceanos/wiki/K-Nearest-Neighbors)
 * [Cross-Validation](https://github.com/jarvis-fga/agua-oceanos/wiki/Cross-Validation)
 * [Classificando Textos](https://github.com/jarvis-fga/agua-oceanos/wiki/Classificando-Textos)
+* [Gráficos com o matplotlib]
 
 ## Decisões
 * [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
