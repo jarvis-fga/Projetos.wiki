@@ -30,6 +30,8 @@
    * [Reunião 05/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-05-09)
    * [Reunião 26/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-26-09)
    * [Checkpoint 28/09](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-28-09)
+   * [Reunião 10/10](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-10-10)
+
 
 ## Recomendações
 * [Recomendações Apresentação 2](https://github.com/jarvis-fga/Projetos/wiki/Recomendações---Apresentação-2)
