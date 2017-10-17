@@ -7,6 +7,7 @@ Essa foi a reunião da equipe na data de 17/10/2017.
 ### Membros presentes
 - Alexandre
 - Daniel
+- Filipe
 - Jeferson
 - Julliana
 - Lucas
