@@ -19,6 +19,7 @@
 * [Gráficos em 3D com o mpl_toolkits](https://github.com/jarvis-fga/Projetos/wiki/Plotando-Gr%C3%A1ficos-3D)
 * [Clustering](https://github.com/jarvis-fga/Projetos/wiki/Clustering)
 * [K-means](https://github.com/jarvis-fga/Projetos/wiki/k-means)
+* [Kohonen](https://github.com/jarvis-fga/Projetos/wiki/Mapas-auto-organiz%C3%A1veis-de-Kohonen)
 
 ## Decisões
 * [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
