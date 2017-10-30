@@ -18,6 +18,7 @@
 * [Gráficos com o matplotlib](https://github.com/jarvis-fga/Projetos/wiki/Gr%C3%A1ficos-com-Matplotlib#gr%C3%A1ficos-com-o-matplotlib)
 * [Gráficos em 3D com o mpl_toolkits](https://github.com/jarvis-fga/Projetos/wiki/Plotando-Gr%C3%A1ficos-3D)
 * [Clustering](https://github.com/jarvis-fga/Projetos/wiki/Clustering)
+* [K-means](https://github.com/jarvis-fga/Projetos/wiki/k-means)
 
 ## Decisões
 * [Apoio a decisões](https://github.com/jarvis-fga/agua-oceanos/wiki/Sistema-de-apoio-a-decis%C3%B5es)
