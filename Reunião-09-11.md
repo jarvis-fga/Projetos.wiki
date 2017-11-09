@@ -1,9 +1,12 @@
 ## Presença
 
-Alexandre
-Jefferson
-Filipe
-Juliana
+* Alexandre
+
+* Jefferson
+
+* Filipe
+
+* Juliana
 
 ## A fazer
 
