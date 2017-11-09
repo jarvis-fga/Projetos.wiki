@@ -39,6 +39,7 @@
    * [Reunião 10/10](https://github.com/jarvis-fga/agua-oceanos/wiki/reuni%C3%A3o-10-10)
    * [Checkpoint 17/10](https://github.com/jarvis-fga/Projetos/wiki/checkpoint-17-10)
    * [Reunião 19/10](https://github.com/jarvis-fga/Projetos/wiki/Reuni%C3%A3o-19-10)
+   * [Reunião 09/11](https://github.com/jarvis-fga/Projetos/wiki/Reunião-09-11)
 
 
 
