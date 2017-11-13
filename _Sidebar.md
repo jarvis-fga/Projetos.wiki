@@ -6,7 +6,7 @@
 * [Descrição do Problema 1](https://github.com/jarvis-fga/agua-oceanos/wiki/Descri%C3%A7%C3%A3o-do-Problema-1)
 * [Descrição do Problema 2](https://github.com/jarvis-fga/Projetos/wiki/Descri%C3%A7%C3%A3o-do-Problema-2)
 * [Descrição do Problema 3](https://github.com/jarvis-fga/Projetos/wiki/Descri%C3%A7%C3%A3o-do-Problema-3)
-* [Descrição do Problema 5](Descrição-do-Problema-5)
+* [Descrição do Problema 5](https://github.com/jarvis-fga/Projetos/wiki/Descri%C3%A7%C3%A3o-do-Problema-5)
 
 ## Estudos
 * [Glossário](https://github.com/jarvis-fga/agua-oceanos/wiki/Gloss%C3%A1rio)
